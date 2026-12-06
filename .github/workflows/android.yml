@@ -17,7 +17,11 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 24
+          node-version: '24.x'
+          check-latest: true
+
+      - name: Check Node Version
+        run: node -v
 
       - name: Setup Java
         uses: actions/setup-java@v4
